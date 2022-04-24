@@ -1,4 +1,4 @@
-# 垃圾蒐集
+# minilisp 的垃圾蒐集
 
 * [理論基礎: 图解GC(垃圾回收)复制算法加强版（1）Cheney的复制算法](https://blog.csdn.net/MrLiii/article/details/113521913)
 
