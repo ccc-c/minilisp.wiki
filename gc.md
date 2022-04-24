@@ -65,8 +65,7 @@ static void gc(void *root) {
 
 其中的 forward 函數
 
-```
-
+```cpp
 // Moves one object from the from-space to the to-space. Returns the object's new address. If the
 // object has already been moved, does nothing but just returns the new address.
 static inline Obj *forward(Obj *obj) { // 將 obj 從 from 區移到 to 區
